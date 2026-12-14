@@ -2,6 +2,10 @@
 
 **BitBattles** es una aplicación móvil educativa para Android, desarrollada en Kotlin, que combina el clásico juego de "Batalla Naval" con conceptos fundamentales de computación. El objetivo es enseñar sobre el **sistema binario**, el **código ASCII** y las **unidades de medida de almacenamiento** de una manera lúdica e interactiva.
 
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=ovh.gabrielhuav.battlenaval_v2"><img alt="Disponible en Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/es-419_badge_web_generic.png" height="72"></a>
+</p>
+
 Este proyecto fue desarrollado como parte de la Maestría en Docencia para la Educación Media Superior (MADEMS) de la UNAM y fue implementado como una herramienta de enseñanza en el Taller de Cómputo del CCH Naucalpan.
 
 ## Descripción del Proyecto
